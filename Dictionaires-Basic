@@ -1,0 +1,178 @@
+# EXERCÍCIOS PARA PRÁTICA | DICIONÁRIOS
+
+'''1. Criando e acessando
+
+Crie um dicionário chamado aluno com:
+
+nome
+idade
+média
+
+Depois, mostre cada key'''
+
+dicionario_aluno = {'nome': 'Beatriz', 'idade': 23, 'media': 10}
+
+print(dicionario_aluno)
+print(dicionario_aluno['nome'])
+print(dicionario_aluno['idade'])
+print(dicionario_aluno['media'])
+
+
+print('* - *-'*20)
+
+
+'''2. Adicionando elementos
+
+Comece com:
+
+produto = {'nome': 'camiseta', 'preco': 50}
+
+Adicione uma nova chave chamada estoque com valor 20.'''
+
+produto = {'nome': 'camiseta', 'preço': 50, 'colecao': 'Verão 2027', 'marca': 'Renner'}
+
+produto['estoque'] = 20         #Em listas não se usa append, se usa  dicionario['chave'] = 'valor'
+
+print(produto)
+print(produto['preço'])
+print(produto['colecao'])
+print(produto['marca'])
+
+print(f'Eu comprei uma {produto['nome']} nas lojas {produto['marca']}')
+
+
+
+print('* - *-'*20)
+
+
+
+
+'''3. Atualizando valor
+
+Dado:
+
+carro = {'marca': 'Toyota', 'ano': 2015}
+
+Atualize o ano para 2022.'''
+
+carro = {'marca': 'Toyota', 'ano': 2020}
+
+carro['ano'] = 2025
+
+print(carro)
+
+
+print('* - *-'*20)
+
+
+
+'''4. Percorrendo dicionário
+
+Dado:
+
+pessoa = {'nome': 'Ana', 'idade': 25, 'cidade': 'SP'}
+
+Use um for para mostrar:
+
+nome: Ana
+idade: 25
+cidade: SP'''
+
+pessoa = {'nome': 'Ana', 'idade': 25, 'cidade': 'SP'}
+
+for chave in pessoa:                            #Para cada chave do dicionário:
+    print(f'{chave}: {pessoa[chave]}')          #print chave e o valor da chave do dicionario pessoa
+
+
+
+print('* - * '*20)
+
+
+
+'''5. Usando .items()
+
+Faça o mesmo exercício anterior, mas usando:
+
+for chave, valor in pessoa.items():'''
+
+
+pessoa = {'nome':'Bianca', 'idade': 28, 'cidade': 'RJ'}
+
+for chave, valor in pessoa.items():             #Uma forma diferente de fazer o exercício anterior
+    print(f'{chave}: {valor}')
+
+
+
+print('* - * '*20)
+
+
+'''6. Verificando chave
+
+Crie um dicionário com informações de um aluno.
+
+Depois:
+
+Verifique se existe a chave 'nota'
+Se existir, mostre o valor
+Se não, mostre "Nota não encontrada"'''
+
+
+aluno = {'nome':'Júlio', 'disciplina': 'Historia', 'media':10}
+
+if 'nota' in aluno:
+    print('Chave "nota" encontrada.')
+else:
+    print('Chave "nota" não encontrada.')
+
+if 'disciplina' in aluno:
+    print('Chave "disciplina" encontrada.')
+else:
+    print('Chave "disciplina" encontrada.')
+
+
+print('* - *-'*20)
+
+
+'''7. Lista dentro de dicionário
+
+Crie:
+
+aluno = {
+    'nome': 'Carlos',
+    'notas': [7.5, 8.0, 6.5]
+}
+
+Mostre a segunda nota.'''
+
+
+aluno = {'nome': 'Christine', 'notas': [7.5, 8.0, 6.5]}
+
+print(aluno['notas'])
+print(aluno['notas'][1])        #Mostrando a segunda nota
+
+
+
+print('* - *-'*20)
+
+
+
+
+'''8. Dicionário dentro de dicionário
+
+Crie:
+
+alunos = {
+    'aluno1': {'nome': 'Ana', 'media': 8},
+    'aluno2': {'nome': 'João', 'media': 6}
+}
+
+Mostre o nome do aluno2.'''
+
+
+alunos = {
+    'aluno1': {'nome': 'Anita', 'media': 8} ,
+    'aluno2': {'nome' : 'Bruna', 'media': 6}
+}
+
+print(alunos['aluno2']['nome'])
+
